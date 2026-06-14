@@ -88,7 +88,7 @@ def get_system_memory():
 # --- EKSEKUSI UTAMA ---
 if __name__ == '__main__':
     # Ubah path di bawah ini sesuai letak file peta 16 GB atau 38 MB milikmu
-    image_paths = ["dataset/Rencana HGU-2 Area-1-1.tif"]
+    image_paths = ["dataset/full_map.tif"]
     path = image_paths[0]
 
     if not os.path.exists(path):
